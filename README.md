@@ -83,3 +83,9 @@ Validation Rules
 - Object-Oriented Programming
 - Unit Testing using JUnit
 - Software Quality Assurance Practices
+
+- Screenshot of test
+<img width="1157" height="662" alt="image" src="https://github.com/user-attachments/assets/6bdcca00-41e3-4e42-a6ef-776809eb491e" />
+ Screenshot of GUI
+<img width="602" height="605" alt="Screenshot 2026-06-07 172512" src="https://github.com/user-attachments/assets/e0d981aa-0ee8-4ddc-9a8e-2b12311a9ab1" />
+
